@@ -8,7 +8,9 @@
 
 ## 下载
 
-到 [Releases](../../releases) 下载 `FloatCam.exe`（约 107 MB，人像模型已内置，无需 Python / OpenCV / ffmpeg）。
+到 [Releases](../../releases) 下载 **`FloatCam_v2.3.0_win64.zip`**（约 107 MB，压缩包内含 `FloatCam.exe`），解压后双击即可运行。
+
+> GitHub 不接受未签名的裸 `.exe` 作为发布附件，故以压缩包形式分发。人像模型已内置，**无需 Python / OpenCV / ffmpeg**，也不需要联网。
 
 - Windows 10 1809+ / Windows 11（64 位）
 - 首次运行若弹“Windows 已保护你的电脑”→ **更多信息 → 仍要运行**（绿色软件未做代码签名）
