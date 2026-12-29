@@ -8,7 +8,10 @@
 
 ## 下载
 
-到 [Releases](../../releases) 下载 **`FloatCam_v2.3.0_win64.zip`**（约 107 MB，压缩包内含 `FloatCam.exe`），解压后双击即可运行。
+> **下载暂停中**。本软件正在办理计算机软件著作权登记，为控制分发范围，Release 附件已暂时撤下。
+> 需要获取请邮件联系 [2778909806@qq.com](mailto:2778909806@qq.com)（非商业用途免费，商业用途需付费授权）。
+
+~~到 [Releases](../../releases) 下载 `FloatCam_v2.3.0_win64.zip`（约 107 MB，内含 `FloatCam.exe`），解压后双击即可运行。~~ 登记完成后恢复公开下载。
 
 > GitHub 不接受未签名的裸 `.exe` 作为发布附件，故以压缩包形式分发。人像模型已内置，**无需 Python / OpenCV / ffmpeg**，也不需要联网。
 
